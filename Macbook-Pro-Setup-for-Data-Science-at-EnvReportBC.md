@@ -11,7 +11,6 @@ Instructions for setting up a MacBook Pro in bcgov, tailored for data science wo
     - `ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/`
 - [Visual Studio Code](https://code.visualstudio.com/)
   - Extensions (Docker, Python, R, Git History)
-- [Slack](https://slack.com/)\*
 - [Inkscape](https://inkscape.org/en/)
 - [Docker](https://www.docker.com/)
 - [Trello](https://trello.com/)\*
