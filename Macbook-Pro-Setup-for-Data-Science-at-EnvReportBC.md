@@ -49,6 +49,9 @@ Instructions for setting up a MacBook Pro in bcgov, tailored for data science wo
 
 The Alfred App is super handy for quickly opening files/folders <https://www.alfredapp.com/>. You can see a demo and how to tailor the App in this YouTube video [here](https://www.youtube.com/watch?v=boKFxBniUH0).
 
+### Terminal:
+Enable New Terminal at Folder: System Preferences > Keyboard > Shortcuts > Services (from [here](https://stackoverflow.com/questions/420456/open-terminal-here-in-mac-os-finder))
+
 ### Git: Install and configure [git](https://git-scm.com/)
 ```
 git --version # Prompts install of OSX commandline tools, including git
