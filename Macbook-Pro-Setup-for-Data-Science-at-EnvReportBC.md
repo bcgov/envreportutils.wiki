@@ -258,6 +258,8 @@ EOF
 
 ## Tune your postgresql installation:
 
+These settings work well on a 2016 Macbook Pro with 16GB of memory. For more information on tuning, see the [postgresql tuning wiki](https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server).
+
 Copy and paste this script in the terminal:
 
 ```
@@ -278,8 +280,8 @@ max_locks_per_transaction = 64
 dynamic_shared_memory_type = posix
 checkpoint_timeout = 30min    # range 30s-1d
 maintenance_work_mem = 2GB
-effective_cache_size = 24GB
-work_mem = 2GB
+effective_cache_size = 8GB
+work_mem = 500MB
 max_wal_size = 10GB
 wal_buffers = 16MB
 shared_buffers = 4GB # Min 128KB
