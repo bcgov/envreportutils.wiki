@@ -1,3 +1,5 @@
+Instructions for setting up a ThinkPad in bcgov, tailored for data science workflows used by ENV teams.
+
 # Data Science Related Installs
 
 ## Install R and RStudio according to these instructions
