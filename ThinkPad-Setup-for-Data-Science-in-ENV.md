@@ -17,7 +17,7 @@
 
 ## Install a text editor you can use
 
-- Sublime (small license fee)
+- Sublime (small licence fee)
 - Visual studio code
 - Emacs
 - vim
@@ -25,7 +25,7 @@
 ## Install git
 
 - https://git-scm.com/downloads
-- Accept all defaults except the choice of text editor. Choose something other than vim
+- Accept all defaults except the choice of text editor, choose something other than vim
 - Configure git with your username and email
 
 ## Configure with GitHub
@@ -33,7 +33,7 @@
 
 # Generic Windows/Lenovo Issues
 
-## Fix F* key issue with thinkpads
+## Fix F* key issue with ThinkPads
 
 - Fn keys (F1, F2, etc) have alternate functions. The default for LENOVE Thinkpads is for the F keys to control volume, brightness, etc. To toggle to more typical behavour press the `Fn` and `Esc/FnLock` keys at the same time. A light should appear on in the `Esc/FnLock` key.
 
