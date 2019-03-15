@@ -121,13 +121,13 @@ brew tap osgeo/osgeo4mac && brew tap --repair
 brew install proj
 brew install geos
 brew install udunits
-brew install gdal2 --with-complete --with-postgresql --with-unsupported --with-armadillo --with-libkml
-brew link --force gdal2
-brew install gdal2-python
+brew install osgeo-gdal
+brew link --force osgeo-gdal
+brew install osgeo-gdal-python
 brew install postgis
 # Install ESRI File GDB drivers so can write to .gdb
-# requires you to add `export GDAL_DRIVER_PATH=/usr/local/lib/gdalplugins` to your 
-brew install gdal2-filegdb
+# requires you to add `export GDAL_DRIVER_PATH=/usr/local/lib/gdalplugins` to your PATH
+brew install osgeo-gdal-filegdb
 
 ## Fira-code is a lovely coding font
 brew tap caskroom/fonts
