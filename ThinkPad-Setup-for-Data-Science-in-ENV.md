@@ -30,8 +30,19 @@ Instructions for setting up a ThinkPad in bcgov, tailored for data science workf
 - Accept all defaults except the choice of text editor, choose something other than vim
 - Configure git with your username and email
 
-## Configure with GitHub
+(see [Chapter 6 of  _Happy Git and GitHub for the useR_](https://happygitwithr.com/install-git.html))
+
+
+## Configure GitHub
+
 - As soon as you try to push to a repo where you have to establish your GitHub profile, git will open an authentication window. Simply provide your GitHub password and subsequent 2nd authentication. This will add a personal access token to your GitHub profile and allow you to push to your repos. 
+
+(see [Chapter 9 of  _Happy Git and GitHub for the useR_](https://happygitwithr.com/push-pull-github.html))
+
+## Connect RStudio to Git and GitHub
+
+- Connecting RStudio to Git and GitHub allows you to pull and push your commits from the RStudio environment. The process is described in [Chapter 12 of  _Happy Git and GitHub for the useR_](https://happygitwithr.com/rstudio-git-github.html).
+
 
 # Generic Windows/Lenovo Issues
 
