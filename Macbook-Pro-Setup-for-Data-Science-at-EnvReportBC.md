@@ -116,18 +116,17 @@ brew install pandoc-citeproc
 brew install libsvg curl libxml2 boost pandoc v8@3.15
 
 # R spatial stuff (sf etc. takes a long time)
-brew unlink gdal
-brew tap osgeo/osgeo4mac && brew tap --repair
-brew install proj
-brew install geos
+brew install gdal
 brew install udunits
-brew install osgeo-gdal
-brew link --force osgeo-gdal
-brew install osgeo-gdal-python
-brew install postgis
+
+# Other spatial stuff:
+brew tap osgeo/osgeo4mac && brew tap --repair
 # Install ESRI File GDB drivers so can write to .gdb
 # requires you to add `export GDAL_DRIVER_PATH=/usr/local/lib/gdalplugins` to your PATH
 brew install osgeo-gdal-filegdb
+brew install osgeo-gdal-python
+brew install postgis
+brew install osgeo-qgis
 
 ## Fira-code is a lovely coding font
 brew tap caskroom/fonts
