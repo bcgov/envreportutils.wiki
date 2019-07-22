@@ -115,19 +115,15 @@ brew install pandoc-citeproc
 # Some libraries for common R packages
 brew install libsvg curl libxml2 boost pandoc v8@3.15
 
-# R spatial stuff (sf etc. takes a long time)
+# R spatial stuff (sf etc. takes a long time) - only needed if want to build sf from source
 brew install pkg-config
 brew install udunits
 brew install gdal
 
-# Other spatial stuff:
-brew tap osgeo/osgeo4mac && brew tap --repair
 # Install ESRI File GDB drivers so can write to .gdb
 # requires you to add `export GDAL_DRIVER_PATH=/usr/local/lib/gdalplugins` to your PATH
+brew tap osgeo/osgeo4mac && brew tap --repair
 brew install osgeo-gdal-filegdb
-brew install osgeo-gdal-python
-brew install postgis
-brew install osgeo-qgis
 
 ## Fira-code is a lovely coding font
 brew tap caskroom/fonts
@@ -207,7 +203,8 @@ brew install python
 ## QGIS: Install [QGIS](http://qgis.org/en/site/)
 
 ```
-brew install qgis3
+brew tap osgeo/osgeo4mac && brew tap --repair
+brew install osgeo-qgis
 ```
 
 It will likely complain that it needs addition Python packages at runtime. These can be installed with:
@@ -233,6 +230,13 @@ fi
 EOF
 ```
 ## PostgreSQL/PostGIS set-up:
+
+### Install
+
+```
+brew install postgresql
+brew install postgis
+```
 
 Copy and paste (and hit return) the following script, which will set environment variables/create aliases that are used often for postgis stuff:
 
