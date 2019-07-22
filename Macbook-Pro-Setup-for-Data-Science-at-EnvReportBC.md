@@ -116,8 +116,9 @@ brew install pandoc-citeproc
 brew install libsvg curl libxml2 boost pandoc v8@3.15
 
 # R spatial stuff (sf etc. takes a long time)
-brew install gdal
+brew install pkg-config
 brew install udunits
+brew install gdal
 
 # Other spatial stuff:
 brew tap osgeo/osgeo4mac && brew tap --repair
